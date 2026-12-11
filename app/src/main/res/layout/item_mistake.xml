@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="10dp"
+    app:cardBackgroundColor="@color/appSurface"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="0dp"
+    app:rippleColor="@android:color/transparent"
+            app:strokeColor="@color/appOutline"
+            app:strokeWidth="1dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="top"
+        android:orientation="horizontal"
+        android:padding="14dp">
+
+        <ImageView
+            android:id="@+id/ivMistakeSign"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:contentDescription="@string/quiz_sign_description"
+            tools:src="@drawable/sign_no_entry" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvMistakePrompt"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/appOnSurface"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                tools:text="Что означает этот знак?" />
+
+            <TextView
+                android:id="@+id/tvMistakeChosen"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:textColor="@color/wrongAnswerColor"
+                android:textSize="13sp"
+                tools:text="Ваш ответ: Уступите дорогу" />
+
+            <TextView
+                android:id="@+id/tvMistakeCorrect"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:textColor="@color/correctAnswerColor"
+                android:textSize="13sp"
+                tools:text="Правильный ответ: Въезд запрещён" />
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

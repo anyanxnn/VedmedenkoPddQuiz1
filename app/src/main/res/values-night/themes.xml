@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.VedmedenkoPddQuiz" parent="Base.Theme.VedmedenkoPddQuiz">
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

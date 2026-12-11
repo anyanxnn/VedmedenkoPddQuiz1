@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="VariantContainerStyle">
+        <item name="android:background">@drawable/shape_rounded_containers</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:paddingEnd">16dp</item>
+        <item name="android:minHeight">60dp</item>
+    </style>
+
+    <style name="VariantNumberStyle">
+        <item name="android:layout_marginStart">12dp</item>
+        <item name="android:background">@drawable/shape_rounded_variants</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">@color/textVariantsColor</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="VariantValueStyle">
+        <item name="android:layout_marginStart">14dp</item>
+        <item name="android:textColor">@color/textVariantsColor</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+
+    <style name="ButtonMainStyle">
+        <item name="android:background">@drawable/shape_button</item>
+        <item name="android:textColor">@color/onPrimary</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:minHeight">54dp</item>
+    </style>
+
+    <style name="SectionTitleStyle">
+        <item name="android:textColor">@color/primaryBlue</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <style name="Widget.Pdd.Chip" parent="Widget.Material3.Chip.Filter">
+        <item name="chipBackgroundColor">@color/chip_bg</item>
+        <item name="android:textColor">@color/chip_text</item>
+        <item name="chipStrokeColor">@color/appOutline</item>
+        <item name="chipStrokeWidth">1dp</item>
+    </style>
+</resources>

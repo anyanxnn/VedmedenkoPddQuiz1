@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primaryBlue">#64B5F6</color>
+    <color name="onPrimary">#000000</color>
+    <color name="appBackground">#121212</color>
+    <color name="appSurface">#1E1E1E</color>
+    <color name="appSurfaceVariant">#333333</color>
+    <color name="appOnSurface">#FFFFFF</color>
+    <color name="appOnSurfaceVariant">#BDBDBD</color>
+    <color name="appOutline">#555555</color>
+
+    <color name="blueSoft">#1A2A3A</color>
+    <color name="blueSoftText">#FFFFFF</color>
+    <color name="amberSoft">#3E2A00</color>
+    <color name="amberText">#FFCA28</color>
+
+    <color name="textVariantsColor">#FFFFFF</color>
+    <color name="correctAnswerColor">#66BB6A</color>
+    <color name="wrongAnswerColor">#EF5350</color>
+    <color name="wrongAnswerColorVariant">#4E1F1F</color>
+    <color name="optionSurface">#1E1E1E</color>
+    <color name="optionSelected">#23384D</color>
+    <color name="successContainer">#1B5E20</color>
+    <color name="errorContainer">#5E1B1B</color>
+    <color name="warning">#FFA726</color>
+    <color name="scrim">#99000000</color>
+</resources>

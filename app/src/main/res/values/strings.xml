@@ -1,0 +1,127 @@
+<resources>
+    <string name="app_name">Викторина по ПДД</string>
+
+    <string name="home_subtitle">Дорожные знаки и правила движения</string>
+    <string name="home_hero">Тренировка и экзамен</string>
+    <string name="home_modes_title">Режимы</string>
+    <string name="home_signs_hint">Основные знаки с описаниями</string>
+    <string name="home_history_hint">Результаты тренировок и экзаменов</string>
+    <string name="home_settings_hint">Напоминание и тема</string>
+    <string name="home_about_hint">Автор и сведения о проекте</string>
+    <string name="home_attempts">%1$d попыток</string>
+    <string name="home_best">лучший %1$d%%</string>
+    <string name="home_stats_title">Ваш прогресс</string>
+    <string name="home_sections_title">Разделы</string>
+    <string name="stats_attempts">Попытки</string>
+    <string name="stats_best">Лучший</string>
+    <string name="stats_average">Средний</string>
+    <string name="stats_empty">Пройдите первый тест, чтобы увидеть статистику</string>
+    <string name="home_database_info">В базе %1$d знаков и %2$d вопросов</string>
+    <string name="mode_training_title">Тренировка</string>
+    <string name="mode_training_desc">10 вопросов, подсказки и разбор ошибок</string>
+    <string name="mode_exam_title">Экзамен</string>
+    <string name="mode_exam_desc">20 вопросов, 20 минут, без подсказок</string>
+    <string name="action_catalog">Справочник знаков</string>
+    <string name="action_history">История</string>
+    <string name="action_settings">Настройки</string>
+    <string name="action_about">Об авторе</string>
+
+    <string name="quiz_progress">Вопрос %1$d из %2$d</string>
+    <string name="quiz_timer">%1$s</string>
+    <string name="quiz_timer_description">Оставшееся время</string>
+    <string name="quiz_sign_description">Дорожный знак</string>
+    <string name="quiz_skip">Пропустить</string>
+    <string name="quiz_next">Далее</string>
+    <string name="quiz_finish">Завершить</string>
+    <string name="quiz_correct">Верно</string>
+    <string name="quiz_wrong">Неверно</string>
+    <string name="quiz_correct_answer">Правильный ответ: %1$s</string>
+    <string name="quiz_loading">Загружаем вопросы…</string>
+    <string name="quiz_error">Не удалось загрузить вопросы</string>
+    <string name="quiz_retry">Повторить</string>
+    <string name="quiz_exit_title">Выйти из теста?</string>
+    <string name="quiz_exit_message">Текущие ответы не сохранятся.</string>
+    <string name="quiz_exit_yes">Выйти</string>
+    <string name="quiz_exit_no">Остаться</string>
+    <string name="quiz_option_description">Вариант %1$d</string>
+
+    <string name="result_title">Результат</string>
+    <string name="result_load_error">Не удалось загрузить результат</string>
+    <string name="result_score">%1$d из %2$d</string>
+    <string name="result_percent">%1$d%%</string>
+    <string name="result_time">Время: %1$s</string>
+    <string name="result_mistakes_title">Разбор ошибок</string>
+    <string name="result_no_mistakes">Все ответы верные. Отличная работа!</string>
+    <string name="result_repeat">Пройти ещё раз</string>
+    <string name="result_home">На главную</string>
+    <string name="result_history">История</string>
+    <string name="result_your_answer">Ваш ответ: %1$s</string>
+    <string name="result_no_answer">Ваш ответ: нет ответа</string>
+    <string name="result_correct_answer">Правильный ответ: %1$s</string>
+    <string name="verdict_passed">Экзамен сдан</string>
+    <string name="verdict_failed">Экзамен не сдан</string>
+    <string name="verdict_excellent">Отличный результат</string>
+    <string name="verdict_good">Хороший результат</string>
+    <string name="verdict_retry">Нужно повторить знаки</string>
+    <string name="verdict_passed_hint">Можно переходить к следующему этапу.</string>
+    <string name="verdict_failed_hint">Повторите ошибки и попробуйте снова.</string>
+    <string name="verdict_good_hint">Ошибки уже видны в разборе ниже.</string>
+
+    <string name="history_title">История</string>
+    <string name="history_subtitle">Последние пройденные тесты</string>
+    <string name="history_empty">Здесь появятся результаты тренировок и экзаменов.</string>
+    <string name="history_mode_training">Тренировка</string>
+    <string name="history_mode_exam">Экзамен</string>
+    <string name="history_date_pattern">d MMMM, HH:mm</string>
+    <string name="history_score">%1$d из %2$d</string>
+    <string name="history_percent">%1$d%%</string>
+    <string name="history_open">Открыть результат</string>
+
+    <string name="catalog_title">Справочник знаков</string>
+    <string name="catalog_search_hint">Поиск по названию или номеру</string>
+    <string name="catalog_all">Все</string>
+    <string name="category_warning">Предупреждающие</string>
+    <string name="category_priority">Приоритет</string>
+    <string name="category_prohibiting">Запрещающие</string>
+    <string name="category_mandatory">Предписывающие</string>
+    <string name="category_special">Особые предписания</string>
+    <string name="category_info">Информационные</string>
+    <string name="catalog_meta">Знак %1$s · %2$s</string>
+    <string name="number_1">1</string>
+    <string name="number_2">2</string>
+    <string name="number_3">3</string>
+    <string name="number_4">4</string>
+    <string name="catalog_empty">Ничего не найдено. Попробуйте другой запрос.</string>
+    <string name="catalog_sign_number">Знак %1$s</string>
+
+    <string name="sign_detail_title">О знаке</string>
+    <string name="sign_detail_local_title">Кратко</string>
+
+    <string name="settings_title">Настройки</string>
+    <string name="settings_theme_title">Тема</string>
+    <string name="settings_theme_system">Как в системе</string>
+    <string name="settings_theme_light">Светлая</string>
+    <string name="settings_theme_dark">Тёмная</string>
+    <string name="settings_about">О приложении</string>
+    <string name="settings_version">Версия %1$s</string>
+    <string name="settings_author">Автор проекта</string>
+
+    <string name="author_title">Об авторе</string>
+    <string name="author_name">Ведмеденко Анна Дмитриевна</string>
+    <string name="author_group">Группа 404-ИС-23</string>
+    <string name="author_role">Автор проекта</string>
+    <string name="author_about_app">О приложении</string>
+    <string name="author_project">Индивидуальный проект «Викторина по ПДД»</string>
+    <string name="author_discipline">МДК.01.03. Разработка мобильных приложений</string>
+    <string name="author_supervisor">Руководитель: Кускова Ф. В.</string>
+    <string name="author_text">Приложение помогает повторить дорожные знаки и проверить себя в тренировке или экзамене. Вопросы и справочник работают без интернета.</string>
+    <string name="author_avatar_description">Фото автора</string>
+
+    <string name="common_back">Назад</string>
+    <string name="common_close">Закрыть</string>
+    <string name="common_ok">Понятно</string>
+    <string name="description_info">Об авторе</string>
+    <string name="description_result_icon">Значок результата</string>
+    <string name="description_sign">Дорожный знак</string>
+    <string name="button_back">Назад</string>
+</resources>
